@@ -1,0 +1,17 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Hytale Server files
+hytale-downloader-linux-amd64
+hytale-downloader-windows-amd64.exe
+*.zip
+Server/
+QUICKSTART.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+.dockerignore
